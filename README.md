@@ -1,4 +1,4 @@
-# Portfolio: Cassava Leaf Disease Classification
+# Portfolio: Cassava Leaf Disease Classification using SVM and CNN
 
 Image Processing · Machine Learning · Web Application
 
