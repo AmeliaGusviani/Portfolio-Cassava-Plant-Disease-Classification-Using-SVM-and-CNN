@@ -9,7 +9,7 @@ Image Processing · Machine Learning · Web Application
    - Applied Histogram of Oriented Gradients (HOG) feature extraction for the SVM model.
    - Developed a CNN model for image classification.
    - Integrated the classification models into a Flask-based web application.
-Technologies Used
+--Technologies Used
   - Microsoft Excel
   - Excel Data Model
   - PivotTables
